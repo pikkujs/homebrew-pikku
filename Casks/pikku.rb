@@ -1,9 +1,9 @@
 cask "pikku" do
-  version "0.12.228"
+  version "0.12.229"
 
   on_arm do
-    url "https://github.com/pikkujs/pikku/releases/download/%40pikku%2Fcli%400.12.228/pikku-darwin-arm64.tar.gz"
-    sha256 "97c687d2460511d43ba271e863085461933cb3bfcd55660447239af846f073b0"
+    url "https://github.com/pikkujs/pikku/releases/download/%40pikku%2Fcli%400.12.229/pikku-darwin-arm64.tar.gz"
+    sha256 "a5ef1e6c28a9a9e4e736e9b5485106ce64fb5aa8a3c06cfe662cbff020d09c3d"
   end
 
   binary "pikku"
